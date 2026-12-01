@@ -1,3 +1,5 @@
 Hello Git and GitHub!
 This is my first practice.
 I am learning Git commands.
+I am learning Git commands.
+This is my second update.
